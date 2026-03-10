@@ -1,0 +1,2 @@
+"use strict";var inputs=document.querySelectorAll("form input");function toLabelText(e){var t=e.replace(/([A-Z])/g," $1").toLowerCase();return t.charAt(0).toUpperCase()+t.slice(1)}inputs.forEach(function(e,t){if(e.id||(e.id="input-".concat(t)),!e.parentElement.querySelector('label[for="'.concat(e.id,'"]'))){var a=document.createElement("label");a.className="field-label",a.htmlFor=e.id,a.textContent=toLabelText(e.name),e.parentElement.insertBefore(a,e)}e.placeholder=toLabelText(e.name)});
+//# sourceMappingURL=js_task_fix_form_DOM.f7b0ee03.js.map
